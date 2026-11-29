@@ -19,6 +19,12 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,50:312E81,100:4F46E5&height=2" width="100%" alt=""/>
 
+## About
+
+AI/ML engineer with hands-on experience across Machine Learning, Deep Learning, Data Science, NLP, Computer Vision and Generative AI. I build end-to-end systems, including multimodal models, evidence-grounded RAG pipelines and deployed APIs, with an emphasis on rigorous evaluation and transparent reporting.
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,50:312E81,100:4F46E5&height=2" width="100%" alt=""/>
+
 <div align="center">
 
 ## Featured Projects
@@ -27,21 +33,18 @@
 
 </div>
 
+<!-- ---------- PROJECT 01 ---------- -->
+<a href="https://github.com/Dhanyaa-shree/SYNTRIQ-Multimodal-Product-Review-Intelligence-Platform"><img src="https://capsule-render.vercel.app/api?type=transparent&text=SYNTRIQ&fontColor=4169E1&stroke=000000&strokeWidth=1&fontSize=32&height=50&fontAlign=11&fontAlignY=55" alt="SYNTRIQ" height="50"/></a>
+
+**Multimodal Product Review Intelligence Platform**
+
 <table>
-<tr>
-<td colspan="2">
-
-<a href="https://github.com/Dhanyaa-shree/SYNTRIQ-Multimodal-Product-Review-Intelligence-Platform"><img src="https://img.shields.io/badge/PROJECT%2001-SYNTRIQ-4F46E5?labelColor=0B1F3A&style=for-the-badge" alt="SYNTRIQ"/></a>
-&nbsp;**Multimodal Product Review Intelligence Platform**
-
-</td>
-</tr>
 <tr>
 <td width="55%" valign="top">
 
 Multimodal AI platform combining **DistilBERT**, **ViT cross-attention fusion**, **YOLOv8** defect detection and **Llama 3** for customer review intelligence.
 
-<sub>**Stack:** PyTorch · Transformers · YOLOv8 · Groq · Flask · AWS</sub>
+<img src="https://img.shields.io/badge/PyTorch-1E2A78?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/> <img src="https://img.shields.io/badge/Transformers-312E81?style=flat-square&logo=huggingface&logoColor=white" alt="Transformers"/> <img src="https://img.shields.io/badge/YOLOv8-4338CA?style=flat-square" alt="YOLOv8"/> <img src="https://img.shields.io/badge/Groq-4F46E5?style=flat-square" alt="Groq"/> <img src="https://img.shields.io/badge/Flask-5B7DB1?style=flat-square&logo=flask&logoColor=white" alt="Flask"/> <img src="https://img.shields.io/badge/AWS-1E2A78?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS"/>
 
 </td>
 <td width="45%" valign="top">
@@ -56,21 +59,20 @@ Multimodal AI platform combining **DistilBERT**, **ViT cross-attention fusion**,
 </tr>
 </table>
 
+<br>
+
+<!-- ---------- PROJECT 02 ---------- -->
+<a href="https://github.com/Dhanyaa-shree/LedgerCapital-Financial-Intelligence-Suite"><img src="https://capsule-render.vercel.app/api?type=transparent&text=LEDGERCAPITAL&fontColor=4169E1&stroke=000000&strokeWidth=1&fontSize=32&height=50&fontAlign=17&fontAlignY=55" alt="LEDGERCAPITAL" height="50"/></a>
+
+**Financial Intelligence Suite**
+
 <table>
-<tr>
-<td colspan="2">
-
-<a href="https://github.com/Dhanyaa-shree/LedgerCapital-Financial-Intelligence-Suite"><img src="https://img.shields.io/badge/PROJECT%2002-LEDGERCAPITAL-3B5BDB?labelColor=0B1F3A&style=for-the-badge" alt="LedgerCapital"/></a>
-&nbsp;**Financial Intelligence Suite**
-
-</td>
-</tr>
 <tr>
 <td width="55%" valign="top">
 
 Financial document intelligence platform combining **evidence-grounded RAG**, structured **KPI extraction**, semantic search and knowledge graph integration modules.
 
-<sub>**Stack:** Python · Flask · React · ChromaDB · DuckDB · Neo4j · Groq</sub>
+<img src="https://img.shields.io/badge/Python-1E2A78?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Flask-312E81?style=flat-square&logo=flask&logoColor=white" alt="Flask"/> <img src="https://img.shields.io/badge/React-4338CA?style=flat-square&logo=react&logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/ChromaDB-4F46E5?style=flat-square" alt="ChromaDB"/> <img src="https://img.shields.io/badge/DuckDB-5B7DB1?style=flat-square&logo=duckdb&logoColor=white" alt="DuckDB"/> <img src="https://img.shields.io/badge/Neo4j-1E2A78?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j"/> <img src="https://img.shields.io/badge/Groq-312E81?style=flat-square" alt="Groq"/>
 
 </td>
 <td width="45%" valign="top">
@@ -87,21 +89,20 @@ ChromaDB, DuckDB, Neo4j and Groq API key
 </tr>
 </table>
 
+<br>
+
+<!-- ---------- PROJECT 03 ---------- -->
+<a href="https://github.com/Dhanyaa-shree/OpsPilot-Cognitive-Support-Engine"><img src="https://capsule-render.vercel.app/api?type=transparent&text=OPSPILOT&fontColor=4169E1&stroke=000000&strokeWidth=1&fontSize=32&height=50&fontAlign=12&fontAlignY=55" alt="OPSPILOT" height="50"/></a>
+
+**Cognitive Support Engine**
+
 <table>
-<tr>
-<td colspan="2">
-
-<a href="https://github.com/Dhanyaa-shree/OpsPilot-Cognitive-Support-Engine"><img src="https://img.shields.io/badge/PROJECT%2003-OPSPILOT-5B7DB1?labelColor=0B1F3A&style=for-the-badge" alt="OpsPilot"/></a>
-&nbsp;**Cognitive Support Engine**
-
-</td>
-</tr>
 <tr>
 <td width="55%" valign="top">
 
 Hybrid **NLP classification** and **evidence-grounded RAG** platform that selectively routes actionable customer messages to Gemini using FAISS retrieval.
 
-<sub>**Stack:** scikit-learn · TensorFlow · spaCy · Gemini · FAISS · FastAPI · SQLite</sub>
+<img src="https://img.shields.io/badge/scikit--learn-1E2A78?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/> <img src="https://img.shields.io/badge/TensorFlow-312E81?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/> <img src="https://img.shields.io/badge/spaCy-4338CA?style=flat-square&logo=spacy&logoColor=white" alt="spaCy"/> <img src="https://img.shields.io/badge/Gemini-4F46E5?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/> <img src="https://img.shields.io/badge/FAISS-5B7DB1?style=flat-square" alt="FAISS"/> <img src="https://img.shields.io/badge/FastAPI-1E2A78?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/SQLite-312E81?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
 
 </td>
 <td width="45%" valign="top">
@@ -152,50 +153,24 @@ Avg. latency **465.57 ms**
 
 </div>
 
-<table>
-<tr>
-<td width="210"><img src="https://img.shields.io/badge/Languages%20%26%20Data-0B1F3A?style=for-the-badge" alt="Languages & Data"/></td>
-<td>
-<img src="https://skillicons.dev/icons?i=py,pandas,numpy,powerbi&theme=dark" height="38" alt="Python, Pandas, NumPy, Power BI"/><br>
-<sub>Python · SQL · Pandas · NumPy · Power BI</sub>
-</td>
-</tr>
-<tr>
-<td><img src="https://img.shields.io/badge/ML%20%26%20DL-1E2A78?style=for-the-badge" alt="ML & DL"/></td>
-<td>
-<img src="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow,keras&theme=dark" height="38" alt="scikit-learn, PyTorch, TensorFlow, Keras"/><br>
-<sub>scikit-learn · PyTorch · TensorFlow · Keras</sub>
-</td>
-</tr>
-<tr>
-<td><img src="https://img.shields.io/badge/NLP%20%26%20Computer%20Vision-312E81?style=for-the-badge" alt="NLP & Computer Vision"/></td>
-<td>
-<img src="https://skillicons.dev/icons?i=opencv,pytorch&theme=dark" height="38" alt="Computer Vision"/><br>
-<sub>Transformers · spaCy · YOLOv8 · CLIP</sub>
-</td>
-</tr>
-<tr>
-<td><img src="https://img.shields.io/badge/Generative%20AI-4338CA?style=for-the-badge" alt="Generative AI"/></td>
-<td>
-<img src="https://skillicons.dev/icons?i=python&theme=dark" height="38" alt="Generative AI"/><br>
-<sub>LLMs · RAG · LangChain · Gemini · Groq · FAISS · ChromaDB</sub>
-</td>
-</tr>
-<tr>
-<td><img src="https://img.shields.io/badge/Development-4F46E5?style=for-the-badge" alt="Development"/></td>
-<td>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,react,postgres,sqlite,neo4j&theme=dark" height="38" alt="FastAPI, Flask, React, PostgreSQL, SQLite, Neo4j"/><br>
-<sub>FastAPI · Flask · React · PostgreSQL · SQLite · DuckDB · Neo4j</sub>
-</td>
-</tr>
-<tr>
-<td><img src="https://img.shields.io/badge/Cloud%20%26%20Tools-5B7DB1?style=for-the-badge" alt="Cloud & Tools"/></td>
-<td>
-<img src="https://skillicons.dev/icons?i=aws,git,github,linux&theme=dark" height="38" alt="AWS, Git, GitHub, Linux"/><br>
-<sub>AWS EC2 · Git · GitHub · Linux</sub>
-</td>
-</tr>
-</table>
+| Category | Technical Skills |
+|:---|:---|
+| **Programming Languages** | Python · SQL · JavaScript · Java (Basics) |
+| **Data Science & Analytics** | Pandas · NumPy · SciPy · Power BI · Exploratory Data Analysis · Statistical Analysis |
+| **Data Visualization** | Matplotlib · Seaborn · Plotly · Chart.js |
+| **Machine Learning** | scikit-learn · XGBoost · Random Forest · SVM · Logistic Regression · K-Means · PCA |
+| **Deep Learning** | PyTorch · TensorFlow · Keras · ANN · CNN · RNN · LSTM · BiLSTM · Transformers |
+| **Natural Language Processing** | spaCy · Hugging Face Transformers · TF-IDF · BERT · DistilBERT · Text Classification |
+| **Computer Vision & Multimodal AI** | YOLOv8 · Vision Transformer (ViT) · CLIP · Object Detection · Cross-Attention · Multimodal Fusion |
+| **Generative AI** | LLMs · RAG · LangChain · Prompt Engineering · Gemini · Groq · Llama 3 · Semantic Search |
+| **Vector Databases** | FAISS · ChromaDB · Embeddings · Cosine Similarity |
+| **Databases & Data Engineering** | PostgreSQL · MySQL · SQLite · DuckDB · Neo4j · Supabase · PyMuPDF |
+| **Backend Development** | FastAPI · Flask · REST APIs · SQLAlchemy · Pydantic · Gunicorn · Uvicorn |
+| **Frontend Development** | HTML5 · CSS3 · JavaScript · React · Vite · Tailwind CSS · Jinja2 · Streamlit |
+| **Cloud Computing** | AWS EC2 · AWS S3 · AWS Lambda · AWS RDS · Google Cloud · Render · Vercel |
+| **DevOps & Version Control** | Git · GitHub · GitHub Actions · Linux · Ubuntu · WSL |
+| **Model Evaluation** | Hyperparameter Tuning · Cross-Validation · Confusion Matrix · Precision · Recall · F1-score · RAG Evaluation |
+| **Development & Testing Tools** | VS Code · Jupyter Notebook · Google Colab · Kaggle · pytest |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,50:312E81,100:4F46E5&height=2" width="100%" alt=""/>
 
@@ -209,31 +184,27 @@ Avg. latency **465.57 ms**
 
 <table>
 <tr>
-<td width="230" valign="top">
-
-<img src="https://img.shields.io/badge/HIOX%20INDIA-0B1F3A?style=for-the-badge" alt="HIOX India"/>  
-<sub>&nbsp;6 months</sub>
-
+<th width="22%" align="center">Company</th>
+<th width="78%" align="left">Role &amp; Contribution</th>
+</tr>
+<tr>
+<td align="center" valign="middle">
+<b>HIOX India Pvt. Ltd.</b><br>
+<sub>6 months</sub>
 </td>
 <td valign="top">
-
-**AI Engineer Intern**  
+<b>AI Engineer Intern</b><br>
 Developed practical AI/ML applications and integrated them with backend services, collaborating through Git-based workflows.
-
 </td>
 </tr>
 <tr>
-<td valign="top">
-
-<img src="https://img.shields.io/badge/SEARCH%20PIN-4F46E5?style=for-the-badge" alt="Search Pin"/>  
-<sub>&nbsp;Apr 2025 – May 2025</sub>
-
+<td align="center" valign="middle">
+<b>Search Pin</b><br>
+<sub>Apr 2025 – May 2025</sub>
 </td>
 <td valign="top">
-
-**Web Development Intern**  
+<b>Web Development Intern</b><br>
 Completed web development training with WordPress, covering theme customization, plugin integration, content management and responsive design.
-
 </td>
 </tr>
 </table>
