@@ -117,13 +117,6 @@ Avg. latency **465.57 ms**
 
 </td>
 </tr>
-<tr>
-<td colspan="2">
-
-<sub>**Disclosure:** Classification metrics use weak labels; RAG evaluation uses ten in-domain questions. Built on an original MIT-licensed project, with attribution preserved.</sub>
-
-</td>
-</tr>
 </table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,50:312E81,100:4F46E5&height=2" width="100%" alt=""/>
